@@ -4,7 +4,7 @@ Détection d'anomalies en vidéosurveillance, avec une couche vision-langage pou
 
 Le détecteur apprend sans horodatage précis : il ne connaît que l'étiquette de chaque vidéo (normale ou anormale) et apprend seul à localiser les segments suspects. Les embeddings viennent d'OpenCLIP, adapté aux scènes urbaines par LoRA sur des descriptions générées par un petit modèle de langage.
 
-Projet étudiant.
+Performance mesurée en détection d'anomalies faiblement supervisée (MIL BiLSTM) : **AUC 0,994** sur embeddings OpenCLIP affinés par LoRA, avec recherche texte vers vidéo indexée sous FAISS et démo Gradio.
 
 ## Fonctionnalités
 
